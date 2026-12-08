@@ -30,10 +30,14 @@ public class Main {
         Scanner s = new Scanner(f);
         while (s.hasNextLine()) {
             Bottle cola = new Bottle(s.nextInt());
-            while (s.hasNextInt()) {
-                total =+ cola.updateAmount(s.nextInt());
-                }
+            total = cola.updateAmount(s.nextInt());
+            total = cola.updateAmount(s.nextInt());
+            total = cola.updateAmount(s.nextInt());
+            total = cola.updateAmount(s.nextInt());
+            total = cola.updateAmount(s.nextInt());
+            total = cola.updateAmount(s.nextInt());
+            total = cola.updateAmount(s.nextInt());
+            System.out.println(total);
             }
-        System.out.println(total);
     }
 }
