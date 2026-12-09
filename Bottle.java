@@ -16,4 +16,8 @@ public class Bottle {
         }
         return size;
     }
+
+        public double gimmeSize() {
+        return size;
+    }
 }
